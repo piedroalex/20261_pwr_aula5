@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laboratório Acessibilidade Nativa - Aula 05</title>
+</head>
+<body>
+
+    <a href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+    <header>
+        <nav aria-label="Navegação Principal">
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li>
+                        <a href="https://google.com" target="_blank" rel="noopener" title="Abre em nova aba">
+                            Google
+                        </a>
+                    </li>
+                </ul>
+        </nav>
+    </header>
+
+    <main id="conteudo-principal">
+        <section>
+            <h2>Perguntas Frequentes (FAQ Nativo)</h2>
+
+            <article>
+                <details>
+                    <summary>O que é HTML Semântico?</summary>
+                    <p>É o uso de tags que descrevem o significado do conteúdo, como &lt;article&gt; e &lt;section&gt;.</p>
+                </details>
+            </article>
+
+            <article>
+                <details>
+                    <summary>Como funciona a âncora?</summary>
+                    <p>Através do atributo href apontando para o ID de um elemento na mesma página.</p>
+                </details>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Aula de Programação Web Responsiva</p>
+    </footer>
+
+</body>
+</html>
